@@ -6,22 +6,6 @@ permalink: /publications/
 classes: wide
 ---
 
-## Patents
-<ol>
-  <li style="text-align: justify;">
-Tuned Liquid Dampers with Porous Media, Japan Patent #3217982, issued August 22, 2018.
-  </li>
-
-  <li style="text-align: justify;">
-Tuned Liquid Dampers with Porous Media, China Patent #ZL20182 0503987.2, issued January 18, 2019.
-  </li>
-
-  <li style="text-align: justify;">
-Tuned Liquid Dampers with Porous Media, Taiwan Patent #M564058, issued July 21, 2018.
-  </li>
-</ol>
----
-
 ## Journal Articles
 <ol>
   <li style="text-align: justify;">
@@ -212,6 +196,22 @@ Kees, C.E., <strong>Tsao, W.H.</strong>, and Schurr, R. (2022). Higher-order met
 
   <li style="text-align: justify;">
 Kees, C.E., Tovar, E., Schurr, R., and <strong>Tsao, W.H.</strong> (2021). High-performance computational models of non-hydrostatic water waves over complex bathymetry. American Geophysical Union Fall Meeting, New Orleans, USA. <a href="/assets/pdf/agu21.pdf" target="_blank">Poster</a>
+  </li>
+</ol>
+---
+
+## Patents
+<ol>
+  <li style="text-align: justify;">
+Tuned Liquid Dampers with Porous Media, Japan Patent #3217982, issued August 22, 2018.
+  </li>
+
+  <li style="text-align: justify;">
+Tuned Liquid Dampers with Porous Media, China Patent #ZL20182 0503987.2, issued January 18, 2019.
+  </li>
+
+  <li style="text-align: justify;">
+Tuned Liquid Dampers with Porous Media, Taiwan Patent #M564058, issued July 21, 2018.
   </li>
 </ol>
 ---
