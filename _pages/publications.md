@@ -9,7 +9,7 @@ classes: wide
 ## Journal Articles
 <ol>
   <li style="text-align: justify;">
-Liu, D.P., Chen, N.C., Zheng, S.W., <strong>Tsao, W.H.</strong>, Heo, T., Manuel, L., Yang, R.Y. (2026). System reliability assessment and design implications for a floating photovoltaic array. <em>Marine Structures</em>, (Under Review).
+Liu, D.P., Chen, N.C., Zheng, S.W., <strong>Tsao, W.H.</strong>, Heo, T., Manuel, L., Yang, R.Y.* (2026). System reliability assessment and design implications for a floating photovoltaic array. <em>Marine Structures</em>, (Under Review).
   </li>
 
   <li style="text-align: justify;">
