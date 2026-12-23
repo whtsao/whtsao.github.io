@@ -95,6 +95,10 @@ Chen, Y.H.<sup>*</sup>, Hwang, W.S. and <strong>Tsao, W.H.</strong> (2017). Nonl
 ## Conference Proceedings
 <ol>
   <li style="text-align: justify;">
+<strong>Tsao, W.H.</strong>, Liu, D.P., Heo, T., Kees, C.E., Manuel, L. (2026). Coupled wind-wave effects on the dynamics of coastal floating photovoltaics. Coastal Engineering Proceedings, 1(39), papers.28. <a href="https://doi.org/10.9753/icce.v39.papers.28" target="_blank">doi: 10.9753/icce.v39.papers.28</a>
+  </li>
+
+  <li style="text-align: justify;">
 <strong>Tsao, W.H.</strong>, Kees, C.E., Lindawson, B. (2025). Exploring pilot digital twin solutions for a floating city in the San Francisco Bay Area, Proceedings of the ASME 2025 44th International Conference on Ocean, Offshore and Arctic Engineering, Vancouver, Canada. <a href="https://doi.org/10.1115/OMAE2025-155271" target="_blank">doi: 10.1115/OMAE2025-155271</a>
   </li>
 
