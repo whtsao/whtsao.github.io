@@ -9,15 +9,15 @@ classes: wide
 ## Journal Articles
 <ol>
   <li style="text-align: justify;">
-Liu, D.P., Chen, N.C., Zheng, S.W., <strong>Tsao, W.H.</strong>, Heo, T., Manuel, L., Yang, R.Y.* (2026). System reliability assessment and design implications for a floating photovoltaic array. <em>Marine Structures</em>, (Under Review).
+Liu, D.P., Chen, N.C., Zheng, S.W., <strong>Tsao, W.H.</strong>, Heo, T., Manuel, L., Yang, R.Y.* (2027). System reliability assessment and design implications for a floating photovoltaic array. <em>Marine Structures</em>, (Under Review).
   </li>
 
   <li style="text-align: justify;">
-Liu, D.P., Heo, T., Kees, C.E., Manuel, L., <strong>Tsao, W.H.<sup>*</sup></strong> (2026). A coupled CutFEM-multibody framework for aerohydrodynamic simulation of floating photovoltaic systems. <em>Applied Ocean Research</em>, (Under Review).
+Liu, D.P., Heo, T., Kees, C.E., Manuel, L., <strong>Tsao, W.H.<sup>*</sup></strong> (2027). A coupled CutFEM-multibody framework for aerohydrodynamic simulation of floating photovoltaic systems. <em>Applied Ocean Research</em>, (Under Review).
   </li>
 
   <li style="text-align: justify;">
-Liu, D.P., Niu, C.W., <strong>Tsao, W.H.</strong>, Chen, Y.C., Manuel, L., Heo, T.* (2026) Active-learning multi-fidelity long-term fatigue assessment of floating offshore wind turbines. <em>Ocean Engineering</em>, (Accepted).
+Liu, D.P., Niu, C.W., <strong>Tsao, W.H.</strong>, Chen, Y.C., Manuel, L., Heo, T.* (2027) Active-learning multi-fidelity long-term fatigue assessment of floating offshore wind turbines. <em>Ocean Engineering</em>, 381, 130215. <a href="https://doi.org/10.1016/j.oceaneng.2026.130215" target="_blank">doi: 10.1016/j.oceaneng.2026.130215</a>
   </li>
 
   <li style="text-align: justify;">
