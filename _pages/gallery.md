@@ -15,6 +15,7 @@ classes: wide
     <div class="gallery-caption">
       December 2026 - Andres presenting his poster on laser scan-based simulations at AGU 2026 in San Francisco.
     </div>
+  </div>
 
   <div class="gallery-card">
     <img class="gallery-photo"
