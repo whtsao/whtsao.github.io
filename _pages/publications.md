@@ -13,7 +13,7 @@ Liu, D.P., Chen, N.C., Zheng, S.W., <strong>Tsao, W.H.</strong>, Heo, T., Manuel
   </li>
 
   <li style="text-align: justify;">
-Liu, D.P., Heo, T., Kees, C.E., Manuel, L., <strong>Tsao, W.H.<sup>*</sup></strong> (2027). A coupled CutFEM-multibody framework for aerohydrodynamic simulation of floating photovoltaic systems. <em>Applied Ocean Research</em>, (Under Review).
+Liu, D.P., Heo, T., Kees, C.E., Manuel, L., <strong>Tsao, W.H.<sup>*</sup></strong> (2027). Aero-Hydrodynamic Simulation of Floating Photovoltaic Systems through Coupling of CutFEM and Multibody Dynamics. <em>Applied Ocean Research</em>, (Accepted).
   </li>
 
   <li style="text-align: justify;">
